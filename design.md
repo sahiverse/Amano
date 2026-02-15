@@ -237,34 +237,3 @@ Amano utilizes a **Hybrid AI Architecture** combining India's Digital Public Inf
   * Lambda cold start latency >3s
   * DynamoDB throttling events detected
   * QR signature verification failure rate >1%
-
-## 7. Hackathon Demo Strategy
-
-### The 3-Minute Pitch Flow
-1. **Problem (30s):** Show real worker testimonial video (Hindi with subtitles) about wage theft and seasonal unemployment.
-2. **Solution (60s):** Live demo of voice onboarding (judge speaks in Hindi, profile created in real-time).
-3. **Differentiation (45s):** Explain Bhashini + Bedrock hybrid (show architecture diagram on slide).
-4. **Impact (30s):** Show mock dashboard with metrics: 500 workers onboarded, 2000 jobs verified, ₹12 lakh wages secured.
-5. **Ask (15s):** "We need AWS credits and mentorship to scale to 10,000 workers in 6 months."
-
-### Technical Demo Checklist
-- [ ] Pre-loaded test worker profile (avoids live API failures)
-- [ ] Mock geofence with judge's current location (instant verification)
-- [ ] Pre-generated QR code for payment demo
-- [ ] Backup video recording of full flow (if live demo fails)
-- [ ] Architecture diagram printed on poster board
-- [ ] Cost breakdown slide (₹3 per job vs. ₹50 for competitors)
-
-### Judge Q&A Preparation
-**Expected Questions:**
-* "Why not use AWS Transcribe?" → Answer: Bhashini is 40% more accurate on rural dialects (cite government study).
-* "How do you prevent GPS spoofing?" → Answer: Geofence + photo proof + anomaly detection (if worker clocks in from 100km away in 1 hour, flag for review).
-* "What if Bhashini API goes down?" → Answer: Automatic fallback to AWS Polly + retry logic + 99.9% uptime SLA.
-* "How do you monetize?" → Answer: ₹20 platform fee per job + premium features for employers (analytics dashboard, bulk hiring).
-* "What's your go-to-market?" → Answer: Partner with local NGOs and government skill development centers for worker onboarding.
-
----
-
-**Document Status:** ✅ Hackathon Ready
-**Last Updated:** 2026-02-15
-**Reviewed By:** Chief Technical Architect
