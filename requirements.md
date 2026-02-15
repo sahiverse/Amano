@@ -133,12 +133,12 @@ The informal economy in India suffers from two systemic failures: **Trust Defici
 * **Government Support:** Bhashini API will remain free for approved projects (confirmed via Digital India portal).
 * **Seasonal Patterns:** Historical job data (3 years) is sufficient for accurate predictions (to be validated in pilot).
 
-## 8. Success Criteria (Hackathon Judging)
+## 8. Success Criteria 
 
 ### Technical Excellence
 * **Functional Demo:** Live voice onboarding + geofence verification + QR payment in <3 minutes.
-* **Architecture Clarity:** Clear explanation of Bhashini + Bedrock hybrid advantage.
-* **Code Quality:** Clean, documented code with unit tests (GitHub repo shared with judges).
+* **Architecture Clarity:** Bhashini + Bedrock hybrid advantage.
+* **Code Quality:** Clean, documented code with unit tests.
 
 ### Innovation & Impact
 * **Unique Value Prop:** "Sathi-Lock" protocol (geofence + QR) is novel in informal labor space.
@@ -150,14 +150,7 @@ The informal economy in India suffers from two systemic failures: **Trust Defici
 * **Serverless Architecture:** Zero idle costs, auto-scaling to 100,000 users without infrastructure changes.
 * **Go-to-Market:** Partnership pipeline with 5 NGOs and 2 government skill centers.
 
-### Presentation Quality
-* **Storytelling:** Emotional hook (worker testimonial) + technical depth (architecture diagram) + business case (unit economics).
-* **Visual Aids:** Live demo + backup video + printed architecture poster.
-* **Q&A Readiness:** Prepared answers for 10 anticipated judge questions.
-
 ---
 
-**Document Status:** ✅ Hackathon Ready (EARS Compliant)
 **Last Updated:** 2026-02-15
 **Total Features:** 4 major features, 10 sub-features
-**Acceptance Criteria:** 35+ testable requirements
